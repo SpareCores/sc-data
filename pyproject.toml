@@ -3,7 +3,8 @@ name = "sparecores-data"
 version = "0.5.1"
 description = "Structured data on cloud servers collected by sparecores-crawler."
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.9"
+license = "MPL-2.0"
 authors = [
   { name="Gergely Daroczi" },
   { name="Attila Nagy" },
@@ -18,7 +19,6 @@ dependencies = [
 keywords = ["cloud", "compute", "etl", "sqlite", "spot-instances", "cost-optimization"]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
   "Operating System :: OS Independent",
   "Development Status :: 5 - Production/Stable",
 ]
